@@ -1,0 +1,62 @@
+{
+ "sku": "CAIN-A75-055",
+ "product": "Memory Evaluation Review",
+ "status": "DELIVERABLE",
+ "evidence_class": "LIBRARY",
+ "parent_bundle": "agentic-75-products-2026-11-12",
+ "parent_bundle_seal": null,
+ "parent_bundle_note": "The Agentic-75 bundle predates the current OMEGA seal scheme and is not in the public seal index; the evidence here is the signed sample, not a sealed corpus bundle.",
+ "sample_verifier": {
+  "exit": 0,
+  "out": "VERDICT: VERIFIED (CAIN-A75-055, 1 record(s), verdicts ['SOUND'])\n",
+  "argv": [
+   "verify_offline.py",
+   "run.json",
+   "--pinned-key",
+   "<public_key.txt>"
+  ]
+ },
+ "files": [
+  {
+   "file": "sample/findings.json",
+   "sha256": "9fbdf0746624cc3e137907872d6fcd8d56442bb71a4d8807ce6935b8050ff872",
+   "bytes": 27613
+  },
+  {
+   "file": "sample/manifest.json",
+   "sha256": "caed590cf03e41edb4d1ee1ac88f4313b0f806c54ff0706c9c7ac2f37494b8fe",
+   "bytes": 732
+  },
+  {
+   "file": "sample/report.md",
+   "sha256": "989def580a31e6942bed3270a9dac3f083a20a1df4ef86e5fdc9f579d1565bac",
+   "bytes": 2258
+  },
+  {
+   "file": "sample/signed-sample/manifest.json",
+   "sha256": "91708d75ab828bfba42bb5c001ceb1999e025cb83a1d0330d228491c87e514f5",
+   "bytes": 549
+  },
+  {
+   "file": "sample/signed-sample/public_key.txt",
+   "sha256": "a0a6f5474db75ca6064e3dc555c0848bfcb29bcbd4619878926236d048034118",
+   "bytes": 45
+  },
+  {
+   "file": "sample/signed-sample/report.md",
+   "sha256": "6c7cc77b98cf74788d1f04ab8ff441e6d427c197eef27c516f41d9d10655918f",
+   "bytes": 1359
+  },
+  {
+   "file": "sample/signed-sample/run.json",
+   "sha256": "195877ad21e397648303fd5a88836528c6f8872b17be3cdc3fc5ea0d77b7a414",
+   "bytes": 20767
+  },
+  {
+   "file": "sample/signed-sample/verify_offline.py",
+   "sha256": "1f782815ec1cef91ccc93e6c016b4b011888564c56b617446bb915223119611e",
+   "bytes": 15771
+  }
+ ],
+ "verify_command": "cd sample/signed-sample && python3 -I verify_offline.py run.json --pinned-key $(cat public_key.txt)"
+}
